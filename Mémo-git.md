@@ -63,7 +63,7 @@ Raccourci `Ctrl+Shift+N`, ou, en haut de la fenêtre, Branch -> New Branch.
 
 Si vous voulez créer cette branche **à partir d'une autre branche** (pour avoir les mêmes fichiers que cette dernière dans votre nouvelle branche), vous devez vous trouver dans cette autre branche. Sinon, par défaut, la nouvelle branche contiendra les mêmes fichiers que master.
 
-Choisissez un nom qui permet de comprendre à quelle Issue correspond cette branche.
+Choisissez un nom qui permet de comprendre à quelle Issue correspond cette branche.  Il n'est pas judicieux de créer une branche par personne : une fois que vous aurez fini de travailler sur une feature, on voudra vous faire un retour avant de merge. Tant que votre branche n'est pas merge, vous ne pourrez pas commit dessus ce qui concerne la prochaine feature sur laquelle vous travaillez, sinon ce travail inachevé devra être merge avec la feature que vous venez de terminer.
 
 ### Changer de branche **_dans GitHub Desktop_**
 Cliquer sur "Current branch" puis sur la branche désirée :
